@@ -1,0 +1,31 @@
+{
+  "loader": {
+    "class_type": "MiMoASRLoader",
+    "inputs": {
+      "model_path": "./models/MiMo-V2.5-ASR",
+      "tokenizer_path": "./models/MiMo-Audio-Tokenizer",
+      "repo_path": "",
+      "force_reload": false
+    }
+  },
+  "load_audio": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "sample.wav"
+    }
+  },
+  "asr": {
+    "class_type": "MiMoASRTranscribe",
+    "inputs": {
+      "model": ["loader", 0],
+      "audio": ["load_audio", 0],
+      "language": "Auto"
+    }
+  },
+  "preview": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": ["asr", 0]
+    }
+  }
+}

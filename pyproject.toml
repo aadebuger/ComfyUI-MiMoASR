@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-mimoasr"
+version = "0.1.2"
+description = "ComfyUI custom nodes for Xiaomi MiMo-V2.5-ASR speech recognition"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [
+    { name = "aadebuger" },
+]
+keywords = ["comfyui", "asr", "speech-recognition", "mimo", "xiaomi", "whisper"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torchaudio",
+]
+
+[project.optional-dependencies]
+cli = [
+    "requests",
+    "websocket-client",
+]
+
+[project.urls]
+Homepage    = "https://github.com/aadebuger/ComfyUI-MiMoASR"
+Issues      = "https://github.com/aadebuger/ComfyUI-MiMoASR/issues"
+Upstream    = "https://github.com/XiaomiMiMo/MiMo-V2.5-ASR"
+HuggingFace = "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-ASR"
+
+[tool.setuptools]
+packages = ["nodes"]

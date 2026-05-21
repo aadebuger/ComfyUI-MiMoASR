@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / scratch
+/out/
+/tmp/
+*.tar.gz
+*.zip
+
+# Models — never commit weights
+/models/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# CLI temp
+mimoasr_*.wav

@@ -1,0 +1,9 @@
+# Runtime deps for the ComfyUI node pack itself.
+# (Heavy deps — torch, transformers, accelerate, librosa, flash-attn —
+#  must come from the upstream MiMo-V2.5-ASR repo's requirements.txt,
+#  installed into your ComfyUI venv. See INSTALL_NOTES.md.)
+torchaudio
+
+# CLI deps (only needed for cli/mimo_asr_cli.py)
+requests
+websocket-client
